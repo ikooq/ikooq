@@ -2,49 +2,35 @@
   "username": "ikooq",
   "name": "ILIAS",
   "fullName": "Baqyt Ilias",
-  "role": "Developer who builds web apps and data tools at hackathons",
+  "role": "Developer · web apps and data tools",
   "location": "Almaty, Kazakhstan",
+  "palette": "green",
 
-  "photo": {
-    "file": "avatar.jpg",
-    "crop": { "x": 0.235, "y": 0.2, "size": 0.55 },
-    "background": "auto",
-    "tolerance": 0.2,
-    "lightSubject": true
-  },
+  "photo": null,
 
-  "about": [
-    { "message": "feat: rundiff, which CI steps got slower than earlier runs", "date": "Dec 2026" },
-    { "message": "ship: dropnet, 296k FTC scam reports in one Neo4j graph", "date": "Nov 2026" },
-    { "message": "ship: paynudge, client chat to PayPal invoice to AI follow-ups", "date": "Nov 2026" },
-    { "message": "init: first repo on GitHub, Almaty", "date": "Jul 2025" }
-  ],
-
-  "stack": [
-    "TypeScript", "JavaScript", "Python", "React",
-    "Next.js", "Node.js", "Three.js", "Tailwind CSS",
-    "Vite", "Supabase", "PostgreSQL", "Neo4j",
-    "Electron", "Vercel", "Cloudflare", "Claude"
-  ],
+  "intro": "I build web apps and data tools, mostly at hackathons and for my own use, working with AI coding agents (Claude Code, Codex) and checking what they produce.",
 
   "projects": [
     {
       "name": "dropnet",
       "url": "https://github.com/ikooq/dropnet",
-      "description": "296,273 real FTC phone-scam reports in a graph that finds the number ranges behind scam calls. WebAssembly demo and MCP tools.",
+      "demo": "https://ikooq.github.io/dropnet/",
+      "description": "296,273 real FTC phone-scam reports in a graph that finds the number ranges behind scam calls. Relate by Neo4j Hackathon 2026.",
       "language": "Python",
-      "tags": ["neo4j", "fraud", "hackathon"]
+      "tags": ["neo4j", "fraud-detection", "webassembly"]
     },
     {
       "name": "paynudge",
       "url": "https://github.com/ikooq/paynudge",
-      "description": "Client chat or screenshot to a PayPal invoice, then AI-written reminders until it is paid, with a person approving each step.",
+      "demo": "https://paynudge-sz4i.onrender.com",
+      "description": "Client chat to a PayPal invoice, then AI-written reminders, with a person approving every step. PayPal AI Hackathon.",
       "language": "JavaScript",
-      "tags": ["paypal", "ai-agent", "hackathon"]
+      "tags": ["paypal", "ai-agent", "invoicing"]
     },
     {
       "name": "rundiff",
       "url": "https://github.com/ikooq/rundiff",
+      "demo": "https://ikooq.github.io/rundiff/",
       "description": "Paste a GitHub Actions run URL and see which jobs and steps got slower than earlier runs. Runs in the browser, no sign-in.",
       "language": "JavaScript",
       "tags": ["github-actions", "ci", "devtools"]
@@ -57,11 +43,18 @@
       "tags": ["three.js", "claude-code", "agents"]
     }
   ],
+  "projectsNote": "Each project README says what works, what doesn't yet, and how the numbers were measured.",
+
+  "stack": [
+    "TypeScript", "JavaScript", "Python", "React",
+    "Next.js", "Node.js", "Three.js", "Tailwind CSS",
+    "Vite", "Supabase", "PostgreSQL", "Neo4j",
+    "Electron", "Vercel", "Cloudflare", "Claude"
+  ],
 
   "links": [
-    { "type": "instagram", "label": "Instagram", "url": "" },
-    { "type": "github", "label": "GitHub", "url": "https://github.com/ikooq" },
     { "type": "linkedin", "label": "LinkedIn", "url": "" },
-    { "type": "email", "label": "Email", "url": "" }
+    { "type": "email", "label": "Email", "url": "" },
+    { "type": "telegram", "label": "Telegram", "url": "" }
   ]
 }
