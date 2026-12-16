@@ -1,0 +1,67 @@
+{
+  "username": "ikooq",
+  "name": "ILIAS",
+  "fullName": "Baqyt Ilias",
+  "role": "Developer who builds web apps and data tools at hackathons",
+  "location": "Almaty, Kazakhstan",
+
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "x": 0.235, "y": 0.2, "size": 0.55 },
+    "background": "auto",
+    "tolerance": 0.2,
+    "lightSubject": true
+  },
+
+  "about": [
+    { "message": "feat: rundiff, which CI steps got slower than earlier runs", "date": "Dec 2026" },
+    { "message": "ship: dropnet, 296k FTC scam reports in one Neo4j graph", "date": "Nov 2026" },
+    { "message": "ship: paynudge, client chat to PayPal invoice to AI follow-ups", "date": "Nov 2026" },
+    { "message": "init: first repo on GitHub, Almaty", "date": "Jul 2025" }
+  ],
+
+  "stack": [
+    "TypeScript", "JavaScript", "Python", "React",
+    "Next.js", "Node.js", "Three.js", "Tailwind CSS",
+    "Vite", "Supabase", "PostgreSQL", "Neo4j",
+    "Electron", "Vercel", "Cloudflare", "Claude"
+  ],
+
+  "projects": [
+    {
+      "name": "dropnet",
+      "url": "https://github.com/ikooq/dropnet",
+      "description": "296,273 real FTC phone-scam reports in a graph that finds the number ranges behind scam calls. WebAssembly demo and MCP tools.",
+      "language": "Python",
+      "tags": ["neo4j", "fraud", "hackathon"]
+    },
+    {
+      "name": "paynudge",
+      "url": "https://github.com/ikooq/paynudge",
+      "description": "Client chat or screenshot to a PayPal invoice, then AI-written reminders until it is paid, with a person approving each step.",
+      "language": "JavaScript",
+      "tags": ["paypal", "ai-agent", "hackathon"]
+    },
+    {
+      "name": "rundiff",
+      "url": "https://github.com/ikooq/rundiff",
+      "description": "Paste a GitHub Actions run URL and see which jobs and steps got slower than earlier runs. Runs in the browser, no sign-in.",
+      "language": "JavaScript",
+      "tags": ["github-actions", "ci", "devtools"]
+    },
+    {
+      "name": "agent-hq",
+      "url": "https://github.com/ikooq/agent-hq",
+      "description": "A live 3D office that shows which Claude Code and Codex sessions are working, stuck or waiting for you. Local, no dependencies.",
+      "language": "JavaScript",
+      "tags": ["three.js", "claude-code", "agents"]
+    }
+  ],
+
+  "links": [
+    { "type": "instagram", "label": "Instagram", "url": "" },
+    { "type": "github", "label": "GitHub", "url": "https://github.com/ikooq" },
+    { "type": "linkedin", "label": "LinkedIn", "url": "" },
+    { "type": "email", "label": "Email", "url": "" }
+  ]
+}
