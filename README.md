@@ -24,5 +24,5 @@ Each project README says what works, what doesn't yet, and how the numbers were 
 ### Stack
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Stack: TypeScript, JavaScript, Python, React, Next.js, Node.js, Three.js, Tailwind CSS, Vite, Supabase, PostgreSQL, Neo4j, Electron, Vercel, Cloudflare, Claude. Languages: TypeScript 37.7%, JavaScript 27.9%, Python 19.7%, HTML 6.9%, CSS 4.9%, Other 2.9%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stack-dark.svg"><img src="./profile/cards/stack-light.svg" width="100%" alt="Stack: TypeScript, JavaScript, Python, React, Next.js, Node.js, Three.js, Tailwind CSS, Vite, Supabase, PostgreSQL, Neo4j, Electron, Vercel, Cloudflare, Claude. Languages: TypeScript 35.5%, JavaScript 31.7%, Python 18.6%, HTML 6.6%, CSS 4.9%, Other 2.7%"></picture>
 </p>
