@@ -1,7 +1,7 @@
 <!-- Made by profile/render.mjs from profile/config.json. Edit the config, not this file. -->
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><img src="./profile/cards/header-light.svg" width="100%" alt="Baqyt Ilias: Developer · web apps and data tools, Almaty, Kazakhstan"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg"><img src="./profile/cards/header-light.svg" width="100%" alt="Azhar Kariyeva: Developer · web apps and data tools, Almaty, Kazakhstan"></picture>
 </p>
 
 I build web apps and data tools, mostly at hackathons and for my own use, working with AI coding agents (Claude Code, Codex) and checking what they produce.
