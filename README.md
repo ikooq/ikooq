@@ -6,6 +6,8 @@
 
 I build web apps and data tools, mostly at hackathons and for my own use, working with AI coding agents (Claude Code, Codex) and checking what they produce.
 
+**Portfolio:** [ikooq.github.io](https://ikooq.github.io/)
+
 ### Projects
 
 <p align="center">
